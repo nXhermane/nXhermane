@@ -73,4 +73,4 @@ I'm a **full-stack developer** who builds web and mobile applications with TypeS
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=nXhermane&icon=10&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=nXhermane&icon=10&color=0e75b6)](https://visitcount.itsvg.in)
